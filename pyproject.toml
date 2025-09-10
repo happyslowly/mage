@@ -1,0 +1,11 @@
+[project]
+name = "mage"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "jinja2>=3.1.6",
+  "langchain>=0.3.27",
+  "langchain-openai>=0.3.32",
+]
